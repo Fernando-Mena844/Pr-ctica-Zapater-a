@@ -1,0 +1,14 @@
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\bin\Debug\frmVista.exe.config
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\bin\Debug\frmVista.exe
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\bin\Debug\frmVista.pdb
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\bin\Debug\Modelos.dll
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\bin\Debug\Modelos.pdb
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.csproj.AssemblyReference.cache
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\Vistas.frmMantenimientoZapatos.resources
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.Properties.Resources.resources
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.csproj.GenerateResource.cache
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.csproj.CoreCompileInputs.cache
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.csproj.Up2Date
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.exe
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.pdb
+C:\Users\ferme\OneDrive\Documentos\Colegio\Rical\Módulos profe Emerson\Sistema administrativo de zapatos\frmVista\obj\Debug\frmVista.exe.config
