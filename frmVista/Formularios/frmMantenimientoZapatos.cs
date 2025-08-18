@@ -86,7 +86,7 @@ namespace Vistas
             cmbCategoria.SelectedIndex = -1;
             dtpFechaRegistro.Value = DateTime.Now;
         }
-        private void LimpiarCamposActualizar()
+        private void LimpiarCamposActualizados()
         {
             txtZapatoActualizado.Text = "";
             txtPrecioActualizado.Text = "";
@@ -112,6 +112,59 @@ namespace Vistas
             {
                 MessageBox.Show("Zapato no eliminado.", "Eliminación no realizada", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
+        }
+
+        private void btnActualizarInformacion_Click(object sender, EventArgs e)
+        {
+            Zapato zapatoActualizado = new Zapato();
+            zapatoActualizado.IdZapato = Convert.ToInt32(dgvActualizarZapatos.CurrentRow.Cells[0].Value);
+            zapatoActualizado.NombreZapato = txtZapatoActualizado.Text;
+            zapatoActualizado.Precio = Convert.ToDouble(txtPrecioActualizado.Text, CultureInfo.InvariantCulture);
+            zapatoActualizado.FechaCreación = dtpRegistroActualizado.Value;
+            zapatoActualizado.IdCategoria = Convert.ToInt32(cmbCategoriaActualizada.SelectedValue);
+            zapatoActualizado.ImagenURL = "";
+
+            if (zapatoActualizado.ActualizarZapato()==true)
+            {
+                MessageBox.Show("Información del zapato actualizada exitosamente.", "Actualización exitosa", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                cargarZapatos();
+                LimpiarCamposActualizados();
+            }
+            else
+            {
+                MessageBox.Show("Error al actualizar la información del zapato.", "Error de actualización", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        private void dgvActualizarZapatos_DoubleClick(object sender, EventArgs e)
+        {
+            txtZapatoActualizado.Text = dgvActualizarZapatos.CurrentRow.Cells[1].Value.ToString();
+        }
+
+        private void dgvRegistrarZapatos_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            txtNombreZapato.Text = dgvRegistrarZapatos.CurrentRow.Cells[1].Value.ToString();
+            txtPrecioZapato.Text = dgvRegistrarZapatos.CurrentRow.Cells[2].Value.ToString();
+            dtpFechaRegistro.Value = DateTime.Parse(dgvRegistrarZapatos.CurrentRow.Cells[4].Value.ToString());
+            cmbCategoria.SelectedValue = dgvRegistrarZapatos.CurrentRow.Cells[5].Value;
+        }
+
+        private void dgvActualizarZapatos_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
+        {
+            txtZapatoActualizado.Text = dgvActualizarZapatos.CurrentRow.Cells[1].Value.ToString();
+            txtPrecioActualizado.Text = dgvActualizarZapatos.CurrentRow.Cells[2].Value.ToString();
+            dtpRegistroActualizado.Value = DateTime.Parse(dgvActualizarZapatos.CurrentRow.Cells[4].Value.ToString());
+            cmbCategoriaActualizada.SelectedValue = dgvActualizarZapatos.CurrentRow.Cells[5].Value;
+        }
+
+        private void btnLimpiarRegistros_Click(object sender, EventArgs e)
+        {
+            LimpiarCamposRegistro();
+        }
+
+        private void btnLimpiarActualizaciones_Click(object sender, EventArgs e)
+        {
+            LimpiarCamposActualizados();
         }
     }
 }

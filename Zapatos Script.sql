@@ -63,11 +63,17 @@ select * from Zapatos;
 go
 ----------------------->Vista
 CREATE VIEW vistaCategoria AS   
-
-SELECT Z.IdZapato AS [N° de Registro], Z.Nombre, Z.Precio, Z.ImagenURL, C.NombreCategoria AS Categoria FROM Zapatos Z
+SELECT Z.IdZapato AS [N° de Registro], 
+    Z.Nombre, 
+    Z.Precio, 
+    Z.ImagenURL, 
+    Z.FechaCreacion AS [Fecha de registro], 
+    C.IdCategoria,
+    C.NombreCategoria AS Categoria
+    FROM Zapatos Z
             INNER JOIN Categorias C ON Z.CategoriaId = C.IdCategoria
 go
 
 select *from vistaCategoria
-
+drop view vistaCategoria
 select IdCategoria, NombreCategoria from Categorias
