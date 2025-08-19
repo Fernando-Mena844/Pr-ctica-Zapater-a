@@ -3,28 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BAB4A857-ABB6-4B7E-8F92-21DE041032F9}|frmVista\\frmVista.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmvista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BAB4A857-ABB6-4B7E-8F92-21DE041032F9}|frmVista\\frmVista.csproj|c:\\users\\ferme\\onedrive\\documentos\\colegio\\rical\\m\u00F3dulos profe emerson\\sistema administrativo de zapatos\\frmvista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BAB4A857-ABB6-4B7E-8F92-21DE041032F9}|frmVista\\frmVista.csproj|solutionrelative:frmvista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BAB4A857-ABB6-4B7E-8F92-21DE041032F9}|frmVista\\frmVista.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmvista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{BAB4A857-ABB6-4B7E-8F92-21DE041032F9}|frmVista\\frmVista.csproj|c:\\users\\ferme\\onedrive\\documentos\\colegio\\rical\\m\u00F3dulos profe emerson\\sistema administrativo de zapatos\\frmvista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{BAB4A857-ABB6-4B7E-8F92-21DE041032F9}|frmVista\\frmVista.csproj|solutionrelative:frmvista\\formularios\\frmmantenimientozapatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|c:\\users\\ferme\\onedrive\\documentos\\colegio\\rical\\m\u00F3dulos profe emerson\\sistema administrativo de zapatos\\modelos\\entidades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\zapato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\modelos\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\talla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\modelos\\conexiondatabase\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F2904F60-625B-4C72-A207-5C7205A348B6}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexiondatabase\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,11 +30,11 @@
               "Title": "frmMantenimientoZapatos.cs",
               "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmVista\\Formularios\\frmMantenimientoZapatos.cs",
               "RelativeDocumentMoniker": "frmVista\\Formularios\\frmMantenimientoZapatos.cs",
-              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmVista\\Formularios\\frmMantenimientoZapatos.cs*",
-              "RelativeToolTip": "frmVista\\Formularios\\frmMantenimientoZapatos.cs*",
-              "ViewState": "AgIAAJAAAAAAAAAAAAAIwKMAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmVista\\Formularios\\frmMantenimientoZapatos.cs",
+              "RelativeToolTip": "frmVista\\Formularios\\frmMantenimientoZapatos.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAQwKkAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T15:54:51.497Z",
+              "WhenOpened": "2025-08-19T01:51:23.891Z",
               "EditorCaption": ""
             },
             {
@@ -57,9 +45,9 @@
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Zapato.cs",
               "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\Modelos\\Entidades\\Zapato.cs",
               "RelativeToolTip": "Modelos\\Entidades\\Zapato.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAYwG0AAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHIAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T19:45:44.261Z",
+              "WhenOpened": "2025-08-19T01:34:35.918Z",
               "EditorCaption": ""
             },
             {
@@ -68,48 +56,11 @@
               "Title": "frmMantenimientoZapatos.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmVista\\Formularios\\frmMantenimientoZapatos.cs",
               "RelativeDocumentMoniker": "frmVista\\Formularios\\frmMantenimientoZapatos.cs",
-              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmVista\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]*",
-              "RelativeToolTip": "frmVista\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]*",
+              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\frmVista\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "frmVista\\Formularios\\frmMantenimientoZapatos.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-15T15:54:42.975Z",
+              "WhenOpened": "2025-08-19T01:33:06.089Z",
               "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Talla.cs",
-              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\Modelos\\Entidades\\Talla.cs",
-              "RelativeDocumentMoniker": "Modelos\\Entidades\\Talla.cs",
-              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\Modelos\\Entidades\\Talla.cs",
-              "RelativeToolTip": "Modelos\\Entidades\\Talla.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T19:45:34.589Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Categoria.cs",
-              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\Modelos\\Entidades\\Categoria.cs",
-              "RelativeDocumentMoniker": "Modelos\\Entidades\\Categoria.cs",
-              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\Modelos\\Entidades\\Categoria.cs",
-              "RelativeToolTip": "Modelos\\Entidades\\Categoria.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T19:45:17.929Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ConexionDB.cs",
-              "DocumentMoniker": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\Modelos\\ConexionDataBase\\ConexionDB.cs",
-              "RelativeDocumentMoniker": "Modelos\\ConexionDataBase\\ConexionDB.cs",
-              "ToolTip": "C:\\Users\\ferme\\OneDrive\\Documentos\\Colegio\\Rical\\M\u00F3dulos profe Emerson\\Sistema administrativo de zapatos\\Modelos\\ConexionDataBase\\ConexionDB.cs",
-              "RelativeToolTip": "Modelos\\ConexionDataBase\\ConexionDB.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-14T19:44:38.419Z"
             }
           ]
         }

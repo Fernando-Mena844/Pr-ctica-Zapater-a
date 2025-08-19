@@ -77,3 +77,14 @@ go
 select *from vistaCategoria
 drop view vistaCategoria
 select IdCategoria, NombreCategoria from Categorias
+
+SELECT Z.IdZapato AS [N° de Registro], 
+    Z.Nombre, 
+    Z.Precio, 
+    Z.ImagenURL, 
+    Z.FechaCreacion AS [Fecha de registro], 
+    C.IdCategoria, 
+    C.NombreCategoria AS Categoria 
+    FROM Zapatos Z
+    INNER JOIN Categorias C ON Z.CategoriaId = C.IdCategoria
+    where Z.Nombre like '%un%'

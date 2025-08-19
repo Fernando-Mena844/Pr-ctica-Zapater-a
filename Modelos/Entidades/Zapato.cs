@@ -111,5 +111,24 @@ namespace Modelos.Entidades
                 return false;
             }
         }
+        //Método para Buscar
+        public static DataTable BuscarZapato(string termino)
+        {
+            SqlConnection conectar = ConexionDB.Conectar();
+            string cadenaBuscar = "SELECT Z.IdZapato AS [N° de Registro], " +
+                "Z.Nombre, " +
+                "Z.Precio, " +
+                "Z.ImagenURL, " +
+                "Z.FechaCreacion AS [Fecha de registro], " +
+                "C.IdCategoria, " +
+                "C.NombreCategoria AS Categoría " +
+                "FROM Zapatos Z " +
+                "INNER JOIN Categorias C ON Z.CategoriaId = C.IdCategoria " +
+                $"WHERE Z.Nombre LIKE '%{termino}%'";
+            SqlDataAdapter data = new SqlDataAdapter(cadenaBuscar, conectar);
+            DataTable tablaBuscar = new DataTable();
+            data.Fill(tablaBuscar);
+            return tablaBuscar;
+        }
     }
 }

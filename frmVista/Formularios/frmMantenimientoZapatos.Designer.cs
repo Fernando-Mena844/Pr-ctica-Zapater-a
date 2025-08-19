@@ -35,6 +35,7 @@
             this.btnRegistrar = new System.Windows.Forms.Button();
             this.btnAñadirImagen = new System.Windows.Forms.Button();
             this.gbProductos = new System.Windows.Forms.GroupBox();
+            this.btnLimpiarRegistros = new System.Windows.Forms.Button();
             this.dgvRegistrarZapatos = new System.Windows.Forms.DataGridView();
             this.gbInfoZapato = new System.Windows.Forms.GroupBox();
             this.cmbCategoria = new System.Windows.Forms.ComboBox();
@@ -46,11 +47,12 @@
             this.lblPreicioZapato = new System.Windows.Forms.Label();
             this.lblNombreZapato = new System.Windows.Forms.Label();
             this.frmtbActualizarInformacion = new System.Windows.Forms.TabPage();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.txtBuscar = new System.Windows.Forms.TextBox();
             this.lblBuscar = new System.Windows.Forms.Label();
             this.btnActualizarInformacion = new System.Windows.Forms.Button();
             this.btnBuscar = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.btnLimpiarActualizaciones = new System.Windows.Forms.Button();
             this.dgvActualizarZapatos = new System.Windows.Forms.DataGridView();
             this.gbInformacionZapato = new System.Windows.Forms.GroupBox();
             this.cmbCategoriaActualizada = new System.Windows.Forms.ComboBox();
@@ -61,8 +63,6 @@
             this.lblFecha = new System.Windows.Forms.Label();
             this.lblPrecio = new System.Windows.Forms.Label();
             this.lblZapato = new System.Windows.Forms.Label();
-            this.btnLimpiarRegistros = new System.Windows.Forms.Button();
-            this.btnLimpiarActualizaciones = new System.Windows.Forms.Button();
             this.tbMantenimentoZapatos.SuspendLayout();
             this.frmtbRegistrarZapatos.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -150,6 +150,16 @@
             this.gbProductos.TabIndex = 1;
             this.gbProductos.TabStop = false;
             this.gbProductos.Text = "Productos del almacen";
+            // 
+            // btnLimpiarRegistros
+            // 
+            this.btnLimpiarRegistros.Location = new System.Drawing.Point(190, -7);
+            this.btnLimpiarRegistros.Name = "btnLimpiarRegistros";
+            this.btnLimpiarRegistros.Size = new System.Drawing.Size(402, 26);
+            this.btnLimpiarRegistros.TabIndex = 4;
+            this.btnLimpiarRegistros.Text = "Limpiar campos";
+            this.btnLimpiarRegistros.UseVisualStyleBackColor = true;
+            this.btnLimpiarRegistros.Click += new System.EventHandler(this.btnLimpiarRegistros_Click);
             // 
             // dgvRegistrarZapatos
             // 
@@ -246,7 +256,7 @@
             // 
             // frmtbActualizarInformacion
             // 
-            this.frmtbActualizarInformacion.Controls.Add(this.textBox3);
+            this.frmtbActualizarInformacion.Controls.Add(this.txtBuscar);
             this.frmtbActualizarInformacion.Controls.Add(this.lblBuscar);
             this.frmtbActualizarInformacion.Controls.Add(this.btnActualizarInformacion);
             this.frmtbActualizarInformacion.Controls.Add(this.btnBuscar);
@@ -260,12 +270,12 @@
             this.frmtbActualizarInformacion.Text = "Actulizar información";
             this.frmtbActualizarInformacion.UseVisualStyleBackColor = true;
             // 
-            // textBox3
+            // txtBuscar
             // 
-            this.textBox3.Location = new System.Drawing.Point(645, 54);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(220, 20);
-            this.textBox3.TabIndex = 6;
+            this.txtBuscar.Location = new System.Drawing.Point(645, 54);
+            this.txtBuscar.Name = "txtBuscar";
+            this.txtBuscar.Size = new System.Drawing.Size(220, 20);
+            this.txtBuscar.TabIndex = 6;
             // 
             // lblBuscar
             // 
@@ -294,6 +304,7 @@
             this.btnBuscar.TabIndex = 5;
             this.btnBuscar.Text = "Buscar";
             this.btnBuscar.UseVisualStyleBackColor = true;
+            this.btnBuscar.Click += new System.EventHandler(this.btnBuscar_Click);
             // 
             // groupBox1
             // 
@@ -306,6 +317,16 @@
             this.groupBox1.TabIndex = 3;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Productos del almacen";
+            // 
+            // btnLimpiarActualizaciones
+            // 
+            this.btnLimpiarActualizaciones.Location = new System.Drawing.Point(190, 0);
+            this.btnLimpiarActualizaciones.Name = "btnLimpiarActualizaciones";
+            this.btnLimpiarActualizaciones.Size = new System.Drawing.Size(402, 26);
+            this.btnLimpiarActualizaciones.TabIndex = 7;
+            this.btnLimpiarActualizaciones.Text = "Limpiar campos";
+            this.btnLimpiarActualizaciones.UseVisualStyleBackColor = true;
+            this.btnLimpiarActualizaciones.Click += new System.EventHandler(this.btnLimpiarActualizaciones_Click);
             // 
             // dgvActualizarZapatos
             // 
@@ -401,26 +422,6 @@
             this.lblZapato.TabIndex = 0;
             this.lblZapato.Text = "Nombre del zapato:";
             // 
-            // btnLimpiarRegistros
-            // 
-            this.btnLimpiarRegistros.Location = new System.Drawing.Point(190, -7);
-            this.btnLimpiarRegistros.Name = "btnLimpiarRegistros";
-            this.btnLimpiarRegistros.Size = new System.Drawing.Size(402, 26);
-            this.btnLimpiarRegistros.TabIndex = 4;
-            this.btnLimpiarRegistros.Text = "Limpiar campos";
-            this.btnLimpiarRegistros.UseVisualStyleBackColor = true;
-            this.btnLimpiarRegistros.Click += new System.EventHandler(this.btnLimpiarRegistros_Click);
-            // 
-            // btnLimpiarActualizaciones
-            // 
-            this.btnLimpiarActualizaciones.Location = new System.Drawing.Point(190, 0);
-            this.btnLimpiarActualizaciones.Name = "btnLimpiarActualizaciones";
-            this.btnLimpiarActualizaciones.Size = new System.Drawing.Size(402, 26);
-            this.btnLimpiarActualizaciones.TabIndex = 7;
-            this.btnLimpiarActualizaciones.Text = "Limpiar campos";
-            this.btnLimpiarActualizaciones.UseVisualStyleBackColor = true;
-            this.btnLimpiarActualizaciones.Click += new System.EventHandler(this.btnLimpiarActualizaciones_Click);
-            // 
             // frmMantenimientoZapatos
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -479,7 +480,7 @@
         private System.Windows.Forms.Label lblBuscar;
         private System.Windows.Forms.Button btnActualizarInformacion;
         private System.Windows.Forms.Button btnBuscar;
-        private System.Windows.Forms.TextBox textBox3;
+        private System.Windows.Forms.TextBox txtBuscar;
         private System.Windows.Forms.DataGridView dgvRegistrarZapatos;
         private System.Windows.Forms.DataGridView dgvActualizarZapatos;
         private System.Windows.Forms.Button btnLimpiarRegistros;

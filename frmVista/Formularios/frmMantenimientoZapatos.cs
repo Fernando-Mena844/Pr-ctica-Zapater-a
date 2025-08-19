@@ -165,6 +165,23 @@ namespace Vistas
         private void btnLimpiarActualizaciones_Click(object sender, EventArgs e)
         {
             LimpiarCamposActualizados();
+            dgvActualizarZapatos.DataSource = null;
+            dgvActualizarZapatos.DataSource = Zapato.CargarZapatos();
+            txtBuscar.Text=string.Empty;
+        }
+
+        private void btnBuscar_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                dgvActualizarZapatos.DataSource = null;
+                dgvActualizarZapatos.DataSource = Zapato.BuscarZapato(txtBuscar.Text);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al buscar datos" + ex, "Error al registrar datos", MessageBoxButtons.OK, MessageBoxIcon.Error);
+
+            }
         }
     }
 }
